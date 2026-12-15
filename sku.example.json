@@ -1,0 +1,7 @@
+{
+  "B01": {
+    "name": "Bình giữ nhiệt trắng",
+    "size": "cao 22 cm, đường kính 7 cm, dung tích 500 ml",
+    "images": ["data/B01/front.jpg", "data/B01/side.jpg"]
+  }
+}
